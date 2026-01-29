@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Likes</title>
+    <link rel="stylesheet" href="buttons.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            position: relative;
+            background-color: #03071e;
+            
+        }
+
+        h1 {
+            text-align: center;
+            position: absolute;
+            top: 10px;
+            width: 100%;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: white;
+            font-size: 120;
+            padding-bottom: 50px;
+            
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            width: 90%;
+            max-width: 1200px;
+            margin-top: 50px; 
+        }
+
+        .box {
+            flex: 1; 
+            padding: 30px;  
+            border-radius: 15px;
+            width: 60%;
+            box-shadow: 0 0 15px hsl(268, 100%, 50%);
+            text-align: left;
+            height: 600px;
+            overflow-y: auto;
+
+        }
+
+        .box h2 {
+            margin-bottom: 15px;
+            color: whitesmoke;
+            text-align: center;
+        }
+
+        .box img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px hsl(268, 100%, 50%);
+        }
+
+        .box p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: whitesmoke;
+            text-align: center;
+            padding-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            .box {
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <h1>My Likes</h1>
+
+    <div class="container">
+        <div class="box">
+            <img src="../images/kendrick.jpg" alt="lamar">
+            <h2>Rapper/Artist</h2>       
+            <p>
+                I've been listening to Kendrick Lamar way before he got famous. He is my favorite rapper and his passion on creating what he loves inspires me to do better.
+            </p>
+
+            <img src="../images/pc.jpg" alt="pc">
+            <h2>Hobby</h2>       
+            <p>
+                When there is free time, I always play and fiddle with my computer. I use my computer to read, to listen, and most importantly, to play and much more.
+            </p>
+
+            <img src="../images/singer.jpg" alt="billie">
+            <h2>Singer</h2>       
+            <p>
+                I've been listening to Billie Eilish for a long time now. Her way of singing her songs makes you want to float and ascend.
+            </p>
+
+            <img src="../images/canton.jpg" alt="pancitcanton">
+            <h2>Food</h2>       
+            <p>
+                What makes my day complete? A hot plate of Pancit Canton with a side of boiled eggs. It is the best thing created in this world.
+            </p>
+
+            <img src="../images/manhwa.png" alt="read">
+            <h2>Manhwas</h2>       
+            <p>
+                This has been my hobby in the pandemic times. It is also my way of passing the time and curing boredom. 
+            </p>
+
+        </div>
+
+        <div class="box">
+            <img src="../images/favgame.jpg" alt="HSR">
+            <h2>Video Game</h2>
+            <p>
+                Honkai: Star Rail, the main theme of this website! I've been playing this game for about 2 years now. This game makes me feel relaxed and stressed at the same time.
+            </p>
+
+            <img src="../images/kafka.jpg" alt="kafka">
+            <h2>Video Game Character</h2>
+            <p>
+                Kafka, is a character from the game 'Honkai: Star Rail'. She is the character that I always use.
+            </p>
+
+            <img src="../images/charlotte.jpg" alt="anime">
+            <h2>Anime</h2>
+            <p>
+                Charlotte is a story that made me start watching anime. It immersed me to the story of the characters.
+            </p>
+
+            <img src="../images/reading.jpeg" alt="activity">
+            <h2>Activity</h2>
+            <p>
+                Reading makes me feel at ease and I can also learn new vocabulary. It is my way of passing time.
+            </p>
+
+            <img src="../images/shrek.jpg" alt="movie">
+            <h2>Movie</h2>
+            <p>
+                The sarcastic and comedic way of portraying the main character Shrek, made me more interested in the movie. Even though it's a child-cartoon movie, it's still the best for me.
+            </p>
+
+        </div>
+        
+    </div>
+    <div class="button-container">
+        <a href="../main.html" class="btn">Main Page</a>
+        <a href="index.html" class="btn">About Me</a>
+        <a href="family.html" class="btn">My Family</a>
+        <a href="likes.html" class="btn">My Likes</a>
+        <a href="friends.html" class="btn">My Friends</a>
+        <a href="places.html" class="btn">My Places</a>
+    </div>
+</body>
+</html> 

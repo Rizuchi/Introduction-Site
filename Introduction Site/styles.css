@@ -1,0 +1,15 @@
+.start-button {
+    background: rgba(0, 0, 0, 0.6);
+    border: none;
+    padding: 15px 80px;
+    font-size: 40px;
+    cursor: pointer;
+    border-radius: 40px;
+    color: white;
+    transition: background 0.3s, color 0.3s;
+}
+
+.start-button:hover {
+    background: rgba(255, 255, 255, 0.8);
+    color: black;
+}

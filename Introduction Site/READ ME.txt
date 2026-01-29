@@ -1,0 +1,8 @@
+Good Day, Sir Desipida. 
+
+As you can see there are 5 files in this folder (this one included). The requirements for the 'Assessment 02' can be seen in the 'assets' folder. Next, should be the 'images' folder, where every images used in the website is stored. 
+
+Please click first the 'main.html' as it will direct you to a page where the other necessary items (such as: About Me, etc.) are linked.
+
+Thank you. Have a blessed day.
+
